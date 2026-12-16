@@ -14,7 +14,7 @@ Product leader with 11 years across product, consulting and tech. I build agenti
 -  [Demo] - https://happysmile-booking-studio.lovable.app/operations
 
 - **[Sector Strength Tracker]**: An automated daily tracker that ranks NSE sectors by momentum and overlays live macro signals — helping swing traders answer "where is the market moving?" before picking a stock.
--  [Demo] - https://rs-dashboard-six.vercel.app
+-  [Demo] - https://sector-strength-tracker.lovable.app
 
 I'm currently open to lead product roles in AI and supply chain.
 
