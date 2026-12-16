@@ -4,7 +4,7 @@ Product leader with 11 years across product, consulting and tech. I build agenti
 
 *A few things I've shipped:*
 
-- An order-to-billing platform across five entities handling ₹500Cr+ in revenue, built around multi-level approvals spanning legal,finance , ops , supply and demand teams, with payment nudges that cut late buyer payments by 8%.
+- An order-to-billing platform across five entities handling ₹500Cr+ in revenue, built around multi-level approvals spanning legal, finance, ops, supply and demand teams, with payment nudges that cut late buyer payments by 8%.
 
 - An inventory model built to take average inventory from ₹29.2Cr to ₹25Cr and turnover from 17.1x to 20x.
 
@@ -18,7 +18,7 @@ Product leader with 11 years across product, consulting and tech. I build agenti
 
 - **[Inventory OS](https://github.com/aashima2169/inventory-os)**: batch-level inventory and margin management for B2B distribution. Tracks every purchase as a batch, so lot-level cost and margin stay visible. [Demo](https://agentic-inventory-six.vercel.app/dashboard/demo)
 
-- **[Flarewise](https://github.com/aashima2169/health-os)**: a multi-agent reasoning system for people with auto-immune conditions who try to figure out the triggers to their flares. Six specialist agents (physician , nutritionist , TCM consultant , dermatologist , psychologist, Gastroenterologist) reason independently and a consolidator runs the case conference. [Demo](https://health-os-virid.vercel.app/api/demo)
+- **[Flarewise](https://github.com/aashima2169/health-os)**: a multi-agent reasoning system for people with auto-immune conditions who try to figure out the triggers to their flares. Six specialist agents (physician, nutritionist, TCM consultant, dermatologist, psychologist, Gastroenterologist) reason independently and a consolidator runs the case conference. [Demo](https://health-os-virid.vercel.app/api/demo)
 
 - **[HappySmile Operations](https://happysmile-booking-studio.lovable.app/operations)**: an AI-and-human operating model for clinic lead handling. Agents make first contact and escalate to front desk with full context when they can't convert. [Demo](https://happysmile-booking-studio.lovable.app/operations)
 
