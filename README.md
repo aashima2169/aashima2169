@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Aashima
 
-<!--
-**aashima2169/aashima2169** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product leader with 11 years across product, consulting and tech. I build agentic systems and ship them, rather than writing specs about them. A product builder at heart, which is why most of what's below actually runs.
 
-Here are some ideas to get you started:
+*Four things you can open without an account:*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Inventory OS](https://github.com/aashima2169/inventory-os)**: batch-level inventory and margin management for B2B distribution. Tracks every purchase as a batch, so lot-level cost and margin stay visible.
+-  [Demo] - https://agentic-inventory-six.vercel.app
+
+- **[Flarewise](https://github.com/aashima2169/health-os)**: a multi-agent reasoning system for people with auto-immune conditions who try to fugure out the triggers to their flares. Six specialist agents (physician , nutritionist , TCM consultant , dermatologist , psychologist, Gastrologist) reason independently and a consolidator runs the case conference.
+-  [Demo] - https://health-os-virid.vercel.app/api/demo
+
+- **[HappySmile Operations]**: an AI-and-human operating model for clinic lead handling. Agents make first contact and escalate to front desk with full context when they can't convert.
+-  [Demo] - https://happysmile-booking-studio.lovable.app/operations
+
+- **[Sector Strength Tracker](https://github.com/aashima2169/rs-dashboard)**: An automated daily tracker that ranks NSE sectors by momentum and overlays live macro signals — helping swing traders answer "where is the market moving?" before picking a stock.
+-  [Demo](https://rs-dashboard-six.vercel.app)
+
+I'm currently open to lead product roles in AI and supply chain.
+
+📫 aashima.kapoordps@gmail.com · [LinkedIn](www.linkedin.com/in/aashima-kapoor)
