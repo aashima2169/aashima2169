@@ -13,4 +13,5 @@ Product leader with 11 years across product, consulting and tech. I build agenti
 - **[Sector Strength Tracker](https://github.com/aashima2169/rs-dashboard)**: An automated daily tracker that ranks NSE sectors by momentum and overlays live macro signals — helping swing traders answer "where is the market moving?" before picking a stock. [Demo](https://sector-strength-tracker.lovable.app)
 
 I'm currently open to senior product and strategy roles.
+
 📫 aashima.kapoordps@gmail.com · [LinkedIn](https://www.linkedin.com/in/aashima-kapoor)
