@@ -10,7 +10,7 @@ Product leader with 11 years across product, consulting and tech. I build agenti
 
 - **[HappySmile Operations](https://happysmile-booking-studio.lovable.app/operations)**: an AI-and-human operating model for clinic lead handling. Agents make first contact and escalate to front desk with full context when they can't convert. [Demo](https://happysmile-booking-studio.lovable.app/operations)
 
-- **[Sector Strength Tracker]https://github.com/aashima2169/rs-dashboard)**: An automated daily tracker that ranks NSE sectors by momentum and overlays live macro signals — helping swing traders answer "where is the market moving?" before picking a stock. [Demo](https://sector-strength-tracker.lovable.app)
+- **[Sector Strength Tracker](https://github.com/aashima2169/rs-dashboard)**: An automated daily tracker that ranks NSE sectors by momentum and overlays live macro signals — helping swing traders answer "where is the market moving?" before picking a stock. [Demo](https://sector-strength-tracker.lovable.app)
 
 I'm currently open to senior product and strategy roles.
 📫 aashima.kapoordps@gmail.com · [LinkedIn](https://www.linkedin.com/in/aashima-kapoor)
